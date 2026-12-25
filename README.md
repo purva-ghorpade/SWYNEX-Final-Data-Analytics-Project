@@ -77,7 +77,7 @@ Detailed findings and their business implications are provided in the Business I
 
 Project Files
 
-File| Description
+File                 |    Description
 Netflix_EDA_SWYNEX.ipynb| Python EDA notebook
 SWYNEX_Data_Cleaning.ipynb| Data cleaning notebook
 netflix_titles.csv| Original dataset
